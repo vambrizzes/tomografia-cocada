@@ -1,6 +1,6 @@
 # Histórico da conversa — Trabalho final de CoCADa (resumo cronológico)
 
-> Histórico resumido, não transcrição literal. Esta versão incorpora a atualização GPT (11), de 17 dez. 2026. A especificação vigente é `Contexto_Trabalho_CoCADa - GPT (21).md`; este arquivo registra decisões e ações realizadas.
+> Histórico resumido, não transcrição literal. Esta versão incorpora a atualização GPT (12), de 17 dez. 2026. A especificação vigente é `Contexto_Trabalho_CoCADa - GPT (22).md`; este arquivo registra decisões e ações realizadas.
 
 ## 1. Pedido inicial
 O estudante precisa produzir o trabalho final da disciplina **Computação Científica e Análise de Dados** (UFRJ): uma aplicação, apresentação ou vídeo (15 a 20 min, com referências) que mostre uma aplicação de qualquer assunto da disciplina, avaliado pela profundidade matemática e pela ligação com o conteúdo. Também quer transformar o trabalho em portfólio profissional (repositório documentado). Quer evitar a Parte 2 (PCA, clusterização, K-means). Materiais enviados: Caderno CoCADa (Juliana, manuscrito), Apostila (Marcello), livro de Pereira e Paixão e Sugestões de Temas do professor.
@@ -177,3 +177,19 @@ Data: 17 dez. 2026 (horário de Brasília).
 10. O prazo original do vídeo (16 dez. 2026) já passou. O estudante ainda não informou se a entrega foi feita; M7 permanece sem confirmação.
 
 **Próximos arquivos:** `Contexto_Trabalho_CoCADa - GPT (22).md` e `Historico_Conversa_CoCADa - GPT (12).md`.
+
+
+## 16. Atualização GPT (12) — M6 validado e M7 preparado
+
+Data: 17 dez. 2026 (horário de Brasília).
+
+1. **M6 confirmado como concluído:** o estudante informou que aplicou, revisou, testou e publicou M6 e confirmou a execução bem-sucedida da GitHub Actions. A etapa é considerada concluída; não reabrir instalação, revisão ou validação do M6.
+2. **Commit M6 conferido no GitHub:** `b1b96a2641443eb0e9dc3b59746306e2ef8b6f53`, mensagem `Documentação do modelo matemático e tornando o workflow reproduzível`.
+3. **M7 preparado:** criado `video/slides_m7_pt.pptx`, deck em português, formato 16:9, 17 slides, com duração planejada de 19:00; criado `video/roteiro_m7_pt.md`, com texto integral de fala, tempos por slide, recomendações de gravação/revisão e conferência dos resultados; criado `video/README.md` com instruções da pasta.
+4. **Tópicos dos slides:** questão central e modelo `Ax=b`; Exercício E5; posto, núcleo e imagem fantasma; phantom CoCADa 5×5 e Shepp–Logan 64×64; solução de norma mínima e dedução QR; EXP4; ruído relativo e mínimos quadrados/EXP5; gradiente descendente e autovalores/EXP6; Gauss–Seidel/Kaczmarz/EXP7; conclusões, limitações e referências.
+5. **Revisão de rigor:** roteiro e slides preservam que norma mínima não é necessariamente imagem verdadeira; não negatividade não é imposta; o posto GF(2) é limite inferior e o caso k=5 atinge posto-coluna completo; o sistema ruidoso em geral é inconsistente e requer mínimos quadrados; Gauss–Seidel/Kaczmarz equivalem no sistema exato consistente estudado; tempos de EXP7 são dependentes da máquina.
+6. **Integridade dos resultados:** os números usados foram comparados com `results/exp1_e5.txt`, `results/m2_phantom_5x5.txt`, `results/exp2_axis_projections.txt`, `results/exp3_rank_table.txt`, `results/exp4_minimum_norm_5x5.txt`, `results/exp5_noise_robustness.txt`, `results/exp6_gradient_descent_e5.txt` e `results/exp7_method_comparison_5x5.txt`.
+7. **Gravação/entrega não confirmada:** os slides e roteiro estão preparados, mas não há confirmação de que o estudante já gravou, editou, publicou ou enviou o vídeo no Google Classroom. O prazo original era 23h59 de 16 dez. 2026 e já passou; não inferir o status de aceitação da entrega.
+8. **Próximo passo operacional:** revisar os arquivos, cronometrar uma leitura, gravar/editar, conferir áudio/imagem, enviar pelo Google Classroom ou link com permissão adequada e confirmar a entrega. O arquivo MP4 não entra no repositório por padrão; adicionar link somente após existir e estar autorizado.
+
+Próximos arquivos: `Contexto_Trabalho_CoCADa - GPT (23).md` e `Historico_Conversa_CoCADa - GPT (13).md`.
